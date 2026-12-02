@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    /* font-family: 'Montserrat', sans-serif; */
+    /* font-size: 16px; */
+    line-height: 1.5;
+    color: hsl(228, 12%, 48%);
+    background-color: hsl(30, 5%, 38%);
+
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-card {
+  display: flex;
+  width: 100%;
+  max-width: 600px;
+  height: 450px;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.product-card img {
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+}
+
+.product-details {
+  width: 50%;
+  padding: 32px;
+}
+
+.product-category {
+  font-size: 12px;
+  font-family: 'Montserrat', serif;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: hsl(228, 12%, 48%);
+}
+
+.product-name {
+  font-size: 28px;
+  font-family: 'Fraunces', serif;
+  color: hsl(212, 21%, 14%);
+  margin: 16px 0;
+  line-height: 1.2;
+}
+
+.product-description {
+  font-size: 14px;
+  font-family: 'Montserrat', sans-serif;
+  color: hsl(228, 12%, 48%);
+  margin-bottom: 24px;
+}
+
+.product-pricing {
+  display: flex;
+  align-items: center;
+  /* justify-content: space-between; */
+  margin-bottom: 24px;
+  gap: 16px;
+}
+
+.current-price {
+  font-size: 24px;
+  font-family: 'Fraunces', serif;
+  color: hsl(158, 36%, 37%);
+  font-weight: 700;
+}
+
+.original-price {
+  font-size: 14px;
+  font-family: 'Montserrat', sans-serif;
+  color: hsl(228, 12%, 48%);
+  text-decoration: line-through;
+}
+
+.add-to-cart-button {
+  width: 100%;
+  padding: 16px;
+  background-color: hsl(158, 36%, 37%);
+  color: hsl(0, 0%, 100%);
+  font-size: 12px;
+  font-weight: 700;
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 1px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.add-to-cart-button:hover {
+  background-color: hsl(158, 36%, 25%);
+}
+
+
+@media (max-width: 600px) {
+
+  main {
+    padding: 16px;
+    align-content: center;
+}
+
+  .product-card {
+    flex-direction: column;
+    height: auto;
+    max-width: 350px;
+    width: 100%;
+  }
+
+  .product-details {
+    width: 100%;
+    padding: 16px;
+  }
+
+  .product-image {
+    width: 100%;
+    height: 240px;
+    flex-shrink: 0;
+}
+
+.product-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+}
