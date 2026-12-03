@@ -81,6 +81,42 @@ This project involved building a recipe page for a simple omelette recipe using 
 - Live Demo: [View Project](https://austinerex01.github.io/frontend-mentor-challenges/recipe%20page/)
 - Source Code: [GitHub Repository](https://github.com/AustineRex01/frontend-mentor-challenges/tree/main/recipe%20page)
 
+
+
+### 05. Product Preview Card
+
+A responsive product preview card built with HTML5 and CSS3 as part of my Frontend Mentor learning journey.
+
+## Overview
+
+This project displays a perfume product with its image, description, pricing, and an Add to Cart button.
+
+The layout adapts to different screen sizes, providing a desktop and mobile viewing experience.
+
+## Built With
+
+- HTML5
+- CSS3
+- Flexbox
+- CSS Media Queries
+- Google Fonts (Fraunces and Montserrat)
+- Font Awesome Icons
+
+## What I Learned
+
+- Using Flexbox to create a two-column layout.
+- Understanding CSS Media Queries and breakpoints.
+- Adjusting layouts for different screen sizes.
+- Using the HTML `<picture>` element to display different images based on screen width.
+- Working with responsive image sizing and positioning.
+
+## Links
+
+- **Live Demo:** [View Project](https://austinerex01.github.io/frontend-mentor-challenges/Product%20preview%20card/product.html)
+- **Source Code:** [GitHub Repository](https://github.com/AustineRex01/frontend-mentor-challenges/tree/main/Product%20preview%20card)
+
+
+
 ## About This Repository
 
 This repository documents my learning journey as I develop my frontend development skills through consistent practice and hands-on projects.
