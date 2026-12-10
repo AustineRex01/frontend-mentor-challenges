@@ -132,8 +132,7 @@ The layout presents the cards in a structured desktop arrangement and adapts to 
 - HTML5
 - CSS3
 - Flexbox
-- CSS Media Queries (if used)
-- Responsive Web Design
+- CSS Media Queries
 
 ## What I Learned
 
