@@ -117,9 +117,47 @@ The layout adapts to different screen sizes, providing a desktop and mobile view
 
 
 
+#06. Four Card Feature Section
+
+A responsive four-card feature section built with HTML5 and CSS3 as part of my Frontend Mentor learning journey.
+
+## Overview
+
+This project showcases four feature cards: Supervisor, Team Builder, Karma, and Calculator.
+
+The layout presents the cards in a structured desktop arrangement and adapts to a single-column layout on smaller screens.
+
+## Built With
+
+- HTML5
+- CSS3
+- Flexbox
+- CSS Media Queries (if used)
+- Responsive Web Design
+
+## What I Learned
+
+- Using semantic HTML to structure webpage content.
+- Understanding nested Flexbox containers.
+- Using Flexbox to create multi-column layouts.
+- Positioning icons within card components.
+- Applying different border colours to individual cards.
+- Understanding how flexible layouts behave across different screen sizes.
+
+## Live Demo
+
+[View Live Site](YOUR-GITHUB-PAGES-LINK)
+
+## Source Code
+
+[View Source Code](YOUR-GITHUB-REPOSITORY-LINK)
+
+
+
 ## About This Repository
 
 This repository documents my learning journey as I develop my frontend development skills through consistent practice and hands-on projects.
 
 More projects will be added as I progress.
+
 
