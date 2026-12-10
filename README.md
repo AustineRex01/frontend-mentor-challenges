@@ -146,7 +146,7 @@ The layout presents the cards in a structured desktop arrangement and adapts to 
 
 ## Live Demo
 
-[View Live Site](YOUR-GITHUB-PAGES-LINK)
+[View Live Site](https://austinerex01.github.io/frontend-mentor-challenges/four%20card%20feature/)
 
 ## Source Code
 
